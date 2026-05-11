@@ -1,0 +1,254 @@
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Table Styles */
+.ant-table-wrapper .ant-table-thead > tr > th {
+  background: #fafaf9 !important;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.ant-table-wrapper .ant-table-tbody > tr:hover > td {
+  background: rgba(19, 78, 74, 0.04) !important;
+}
+
+/* Table Responsive */
+.ant-table-wrapper {
+  overflow-x: auto;
+}
+
+/* Card Hover Effect */
+.ant-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Card border radius */
+.ant-card {
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.ant-card-bordered {
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Modal Animation */
+.ant-modal {
+  top: 60px;
+  max-width: 90vw;
+}
+
+/* Badge Style Override */
+.ant-badge-count {
+  box-shadow: none;
+}
+
+/* Menu Item Hover */
+.ant-menu-item:hover {
+  border-radius: 8px;
+}
+
+/* Statistic Value */
+.ant-statistic-content-value {
+  font-family: var(--font-heading);
+}
+
+/* Breadcrumb */
+.ant-breadcrumb {
+  font-size: 13px;
+}
+
+/* Page Title */
+h3.ant-typography {
+  font-family: var(--font-heading);
+}
+
+/* Table Empty */
+.ant-empty-description {
+  color: #999;
+}
+
+/* Card Title */
+.ant-card-head-title {
+  font-weight: 600;
+}
+
+/* Button Icon Spacing */
+.ant-btn-icon-only {
+  margin-right: 0;
+}
+
+/* Tag Style */
+.ant-tag {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Form Labels */
+.ant-form-item-label > label {
+  font-weight: 500;
+  color: #333;
+}
+
+/* Input Focus */
+.ant-input:focus,
+.ant-input-focused,
+.ant-select-focused .ant-select-selector {
+  border-color: #134e4a !important;
+  box-shadow: 0 0 0 2px rgba(19, 78, 74, 0.1) !important;
+}
+
+/* Select Dropdown */
+.ant-select-item-option-selected {
+  background-color: rgba(19, 78, 74, 0.1) !important;
+}
+
+/* Pagination */
+.ant-pagination-total-text {
+  color: #999;
+  font-size: 13px;
+}
+
+/* Statistic Title */
+.ant-statistic-title {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 4px;
+}
+
+/* Form grid spacing */
+.ant-form-item {
+  margin-bottom: 16px;
+}
+
+/* Table cell padding */
+.ant-table-cell {
+  padding: 12px 16px !important;
+}
+
+/* Badge dot */
+.ant-badge-dot {
+  box-shadow: none;
+}
+
+/* Dropdown menu */
+.ant-dropdown-menu {
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Popconfirm */
+.ant-popconfirm {
+  z-index: 1050;
+}
+
+/* Alert action link */
+.ant-alert-action a {
+  color: #134e4a;
+  font-weight: 500;
+}
+
+.ant-alert-action a:hover {
+  text-decoration: underline;
+}
+
+/* Modal header */
+.ant-modal-header {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 16px 24px;
+}
+
+.ant-modal-body {
+  padding: 20px 24px;
+}
+
+.ant-modal-footer {
+  border-top: 1px solid #f0f0f0;
+  padding: 12px 24px;
+}
+
+/* Header shadow */
+.ant-layout-header {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+/* Steps custom */
+.ant-steps-item-description {
+  font-size: 12px !important;
+}
+
+/* Menu active */
+.ant-menu-item-selected::after {
+  border-bottom: 2px solid #134e4a !important;
+}
+
+/* Sider shadow */
+.ant-layout-sider {
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Row gutter for stats */
+.ant-row > div {
+  margin-bottom: 0;
+}
+
+/* Float Button */
+.ant-float-btn-group {
+  bottom: 80px !important;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 768px) {
+  .ant-layout-sider {
+    position: fixed !important;
+    z-index: 200;
+  }
+  
+  .ant-layout-sider-hidden {
+    transform: translateX(-100%);
+  }
+  
+  .ant-modal {
+    max-width: calc(100vw - 32px);
+    margin: 16px auto;
+  }
+  
+  .ant-modal-content {
+    border-radius: 8px;
+  }
+  
+  .ant-card {
+    border-radius: 8px !important;
+  }
+  
+  .ant-statistic-content-value {
+    font-size: 24px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .ant-layout-content {
+    padding: 12px !important;
+  }
+  
+  .ant-breadcrumb {
+    display: none;
+  }
+}
